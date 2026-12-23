@@ -1,0 +1,286 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 1190.551 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+[ 11 0 R 12 0 R ]
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F1-0 9 0 R
+/F2 8 0 R
+/F2-0 10 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/Length 2562
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+1.2 w
+n 11.90551 8.418898 1166.74 825.052 re S
+n 881.0079 16.8378 297.6378 117.8646 re S
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 889.0079 116.7024 Tm (INVENTED WATER TREATMENT PLANT) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 889.0079 100.7024 Tm (PIPING AND INSTRUMENT DIAGRAM - TREATED WATER STORAGE) Tj T* ET
+BT 1 0 0 1 889.0079 28.8378 Tm (DRAWING No.) Tj T* ET
+BT /F2 12 Tf 14.4 TL ET
+BT 1 0 0 1 956.0079 26.8378 Tm (WT-PID-1301) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 1108.646 28.8378 Tm (REV C) Tj T* ET
+n 881.0079 151.5402 297.6378 134.7024 re S
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 887.0079 272.2425 Tm (REV   DATE         DESCRIPTION) Tj T* ET
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 887.0079 258.2425 Tm (A     2026-03-02   ISSUED FOR REVIEW) Tj T* ET
+BT 1 0 0 1 887.0079 246.2425 Tm (B     2026-06-15   ISSUED FOR DESIGN) Tj T* ET
+BT 1 0 0 1 887.0079 234.2425 Tm (C     2026-09-30   ISSUED FOR CONSTRUCTION) Tj T* ET
+n 881.0079 505.1339 297.6378 311.4992 re S
+BT /F2 8 Tf 9.6 TL ET
+BT 1 0 0 1 887.0079 802.6331 Tm (NOTES) Tj T* ET
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 887.0079 788.6331 Tm (1. ALL DIMENSIONS IN MM UNLESS NOTED.) Tj T* ET
+BT 1 0 0 1 887.0079 776.6331 Tm (2. INSTRUMENT BUBBLES SHOW FUNCTION AND LOOP NUMBER;) Tj T* ET
+BT 1 0 0 1 887.0079 764.6331 Tm (   THE AREA IS GIVEN BY THE DRAWING NUMBER.) Tj T* ET
+1.5 w
+n 45.71654 250.5134 m 835.2913 250.5134 l S
+BT /F1 7 Tf 8.4 TL ET
+BT 1 0 0 1 55.71654 254.5134 Tm (8"-TW-1301-A1) Tj T* ET
+1 w
+n 65.71654 62.51339 110 28 re S
+BT /F1 7 Tf 8.4 TL ET
+BT 1 0 0 1 70.71654 73.51339 Tm (T-106 TREATED WATER TANK) Tj T* ET
+.8 w
+n
+90.71654 739.3764 m
+90.71654 747.6606 84.00081 754.3764 75.71654 754.3764 c
+67.43226 754.3764 60.71654 747.6606 60.71654 739.3764 c
+60.71654 731.0921 67.43226 724.3764 75.71654 724.3764 c
+84.00081 724.3764 90.71654 731.0921 90.71654 739.3764 c
+S
+n 60.71654 739.3764 m 90.71654 739.3764 l S
+BT /F1 7 Tf 8.4 TL ET
+BT 1 0 0 1 71.63204 742.8764 Tm (LT) Tj T* ET
+BT 1 0 0 1 69.87854 730.3764 Tm (001) Tj T* ET
+BT /F1 7 Tf 8.4 TL ET
+BT 1 0 0 1 137.0026 742.3764 Tm (1300-LT-) Tj T* ET
+BT 1 0 0 1 137.0026 733.3764 Tm (002) Tj T* ET
+.8 w
+n
+257.2887 739.3764 m
+257.2887 747.6606 250.573 754.3764 242.2887 754.3764 c
+234.0044 754.3764 227.2887 747.6606 227.2887 739.3764 c
+227.2887 731.0921 234.0044 724.3764 242.2887 724.3764 c
+250.573 724.3764 257.2887 731.0921 257.2887 739.3764 c
+S
+n 227.2887 739.3764 m 257.2887 739.3764 l S
+BT /F1 7 Tf 8.4 TL ET
+BT 1 0 0 1 238.2042 742.8764 Tm (LT) Tj T* ET
+BT 1 0 0 1 236.4507 730.3764 Tm (003) Tj T* ET
+ 
+
+Q
+
+endstream
+endobj
+12 0 obj
+<<
+/Length 931
+>>
+stream
+q
+0.0 0.0 1190.551 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.13 0.55 0.13 RG
+1.4 w
+n
+67.87854 726.9274 15.676 23.5 re
+S
+[ ] 0 d
+0.13 0.55 0.13 RG
+1.4 w
+n
+234.4507 726.9274 15.676 23.5 re
+S
+[ ] 0 d
+0.13 0.55 0.13 RG
+1.4 w
+n
+135.0026 729.9274 32.399 20 re
+S
+[ ] 0 d
+0.55 0.55 0.55 RG
+0.8 w
+[ 2 2 ] 0 d
+n
+53.71654 251.0644 52.384 11 re
+S
+[ ] 0 d
+0.55 0.55 0.55 RG
+0.8 w
+[ 2 2 ] 0 d
+n
+68.71654 70.06439 22.284 11 re
+S
+[ ] 0 d
+BT
+/F2-0 7 Tf
+8.4 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 20 819.8898 Tm
+(Read by the P\046ID extractor\072) Tj
+T*
+ET
+0.13 0.55 0.13 RG
+1.4 w
+n
+20 807.8898 14 7 re
+S
+[ ] 0 d
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 38 808.8898 Tm
+(certain) Tj
+T*
+ET
+0.93 0.49 0 RG
+1.4 w
+n
+20 796.8898 14 7 re
+S
+[ ] 0 d
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 38 797.8898 Tm
+(doubtful) Tj
+T*
+ET
+0.55 0.55 0.55 RG
+1.4 w
+[ 2 2 ] 0 d
+n
+20 785.8898 14 7 re
+S
+[ ] 0 d
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 38 786.8898 Tm
+(excluded) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000162 00000 n 
+0000000361 00000 n 
+0000000394 00000 n 
+0000000460 00000 n 
+0000000567 00000 n 
+0000000679 00000 n 
+0000000786 00000 n 
+0000000899 00000 n 
+0000003514 00000 n 
+trailer
+<<
+/Size 13
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+4497
+%%EOF
