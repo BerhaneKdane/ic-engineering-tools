@@ -18,6 +18,13 @@ commissioning, loop checks and FAT/SAT, to see at a glance which signals are wro
 that is not on the same computer is refused unless the connection is signed and encrypted with a trusted
 certificate; passwords are taken from environment variables, never from files.
 
+| Rules | What they do |
+| --- | --- |
+| S1-S4, security | Basic256Sha256 Sign & Encrypt, with certificates trusted both ways; login with a read-only account, so a write is refused by the server itself; a refused connection says why in plain words (login refused, certificate not trusted, wrong server certificate, no endpoint for that security); node names from a pattern, so Siemens-style names such as `ns=3;s="DB_AI"."1100_PT_001".PV` fit through settings |
+
+All of this was tested against the simulator running in secured mode, including the refusals: wrong
+password, anonymous login, untrusted certificate, wrong server certificate and an attempted write.
+
 **Tags, ranges, units and alarm limits come from the project's I/O list**, so the dashboard fits a new plant
 through its settings. It was tested end to end on an invented water treatment plant served by its own OPC UA
 simulator, with scripted events: bad quality, frozen values, out-of-range values, alarms and a 15-second

@@ -1,0 +1,63 @@
+# Contractor B (invented): the messy-data test. A second contractor's I/O list, laid out very differently,
+# fitted with settings only. Everything here is a setting; nothing about this contractor is in the code.
+project: Invented pumping and dosing station (contractor B test)
+system_profile: generic
+report_language: fr
+files:
+  io_list: contractor_b_project/Liste_ES.xlsx
+  card_layout: contractor_b_project/Cartes.xlsx
+io_list_layout: {sheets: all, header_row: 7}   # one sheet per area; titles merged down over rows 6-7 are read
+column_mapping:
+  Repère: tag
+  Désignation: description
+  Schéma: pid_ref
+  Signal: signal_type
+  Sécurité: system
+  Ex: is
+  Plage: range_text            # "0 - 10" in one cell, see split_columns
+  Unité: unit
+  BB: alarm_ll
+  B: alarm_l
+  H: alarm_h
+  HH: alarm_hh
+  Bas: trip_l
+  Haut: trip_h
+  Armoire: cabinet
+  "Châssis / Empl.": rack_slot  # "1/04"
+  Voie: channel
+  Typique: loop_typical
+  État: status
+split_columns:
+  range_text: '(?P<range_low>-?\d+(?:[.,]\d+)?)\s*-\s*(?P<range_high>-?\d+(?:[.,]\d+)?)'
+  rack_slot: '(?P<rack>\d+)\s*/\s*(?P<slot>\d+)'
+value_mapping:
+  signal_type: {'^EA\b': AI, '^SA\b': AO, '^ET\b': DI, '^ST\b': DO}
+  system: {'SIL\s*[1-4]': SIS, _empty: BPCS}
+  is: {'^Ex\s*i': Y, _empty: N}
+ignore_rows:
+  - {field: status, pattern: '^supprim'}
+  - {field: tag, pattern: '^(?!R[ÉE]SERVE)[A-ZÉÈÊÀÂÇÔÛ ]+$'}     # section title rows ("POMPES DE RELEVAGE")
+spare_rows: {field: tag, pattern: '^R[ÉE]SERVE'}
+card_layout_layout: {sheet: Matériel, header_row: 1}
+card_layout_value_mapping:
+  signal_type: {'^EA$': AI, '^SA$': AO, '^ET$': DI, '^ST$': DO}
+card_layout_mapping:
+  Armoire: cabinet
+  Châssis: rack
+  Emplacement: slot
+  Référence: model
+  Type: signal_type
+  "Nb voies": channels
+  Sécurité: safety_card
+  "Ex i": is
+  "Alimentation boucle": loop_power
+loop_typicals:
+  TYP-EA-01: [AI]
+  TYP-SA-01: [AO]
+  TYP-ET-01: [DI]
+  TYP-ST-01: [DO]
+overrides:
+  parameters:
+    tag_pattern: '^\d{4}-[A-Z]{2,4}-\d{3}[A-Z]?$'
+    mandatory_columns: [tag, description, signal_type, range_low, range_high, unit,
+                        cabinet, rack, slot, channel, pid_ref, loop_typical]

@@ -6,7 +6,9 @@ from P&ID drawings, and watching a plant's values and alarms over OPC UA.
 
 **One engine, any system.** Nothing about a client or a control system is written in the code. Column
 names, tag formats, units, card types, matrix layouts, naming of feedbacks, alarm priorities: all of it
-lives in a settings file per project. A new client is a new settings file, not a new program.
+lives in a settings file per project. A new client is a new settings file, not a new program. The examples
+include two invented I/O lists laid out very differently (one in English on one sheet; one in French, one sheet
+per area, merged title cells, range and rack/slot in one cell): the same checker reads both, through settings only.
 
 **Rules, not guesswork.** Every check and every test step comes from a written rule. The same input
 always gives the same result, and every result says which rule produced it. The tools use no AI when
@@ -49,9 +51,12 @@ the list; the rest is shown on a marked copy of the drawing, so nothing is dropp
 [`examples/`](examples/) holds a complete invented project, an invented water treatment plant, and what the
 tools produced from it:
 
-- `input/`: an I/O list with 11 deliberate errors, its card layout, a cause & effect matrix with 12
-  answer-key cases (errors to find), and 5 P&ID drawings (4 P&IDs and a legend sheet) with traps
-- `output/`: the I/O check report, the FAT procedure, the extracted P&ID tag list and the marked drawings
+- `input/`: an I/O list with 11 deliberate errors and 3 traps (correct rows that look wrong), its card layout,
+  a cause & effect matrix with 13 answer-key cases, and 5 P&ID drawings (4 P&IDs and a legend sheet) with traps
+- `input/contractor_b/`: a second contractor's I/O list in French (10 errors, 4 traps), its card layout, and
+  the settings file that fits it
+- `output/`: the I/O check reports for both lists, the FAT procedure, the extracted P&ID tag list and the
+  marked drawings
 
 Each tool is tested against a written answer key for these files: every injected error must be found, and
 nothing else may be reported. A deliberate fault in the code must make the tests fail.
@@ -59,7 +64,7 @@ nothing else may be reported. A deliberate fault in the code must make the tests
 ## Standards the rules follow
 
 IEC 61131-3, IEC 61511 / IEC 61508 (functional safety), IEC 62443 (OT security: the dashboard is read-only,
-local, and refuses unencrypted remote servers), EN 62682 (alarm management), ISA-5.1 (tags and symbols),
+local, signs and encrypts its OPC UA connection and logs in with a read-only account), EN 62682 (alarm management), ISA-5.1 (tags and symbols),
 NAMUR NE 43 (signal fault limits).
 
 ## Limits
@@ -71,7 +76,8 @@ independent verification.
 
 ## Status and contact
 
-The tools are working and tested on invented data (about 390 automatic tests). The source code is private.
+The tools are working and tested on invented data (about 440 automatic tests). The plant dashboard has been
+tested against an OPC UA simulator with Siemens-style node names; a test on a real controller is next. The source code is private.
 Demonstrations and pilot projects on your own data are possible on request: open an issue in this
 repository to get in touch.
 
